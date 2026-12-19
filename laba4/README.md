@@ -246,7 +246,7 @@ fdisk -l
 
 ```bash
 #!/bin/bash
-# Оповещение о заполнении диска. Использование: disk_check.sh [порог_в_процентах]
+
 LIMIT=${1:-80}
 LOG=/var/log/disk_alert.log
 
